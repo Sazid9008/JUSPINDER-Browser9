@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="JUSPINDER Browser — Next-Gen Privacy-First AI Browser Built in India">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070e" />
+      <stop offset="50%" stop-color="#0b1224" />
+      <stop offset="100%" stop-color="#090d1a" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="84%" cy="78%" r="46%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow3" cx="55%" cy="12%" r="36%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="48%" stop-color="#93c5fd" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="tricolor" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF9933" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#138808" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="24" fill="url(#bg)" />
+  <rect width="1200" height="340" rx="24" fill="url(#grid)" />
+  <rect width="1200" height="340" rx="24" fill="url(#glow1)" />
+  <rect width="1200" height="340" rx="24" fill="url(#glow2)" />
+  <rect width="1200" height="340" rx="24" fill="url(#glow3)" />
+  <rect x="1.5" y="1.5" width="1197" height="337" rx="23" fill="none" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1.5" />
+
+  <!-- Top Indian Tricolor Accent Bar -->
+  <rect x="440" y="0" width="320" height="4" rx="2" fill="url(#tricolor)" />
+
+  <!-- Status Pill -->
+  <rect x="415" y="42" width="370" height="34" rx="17" fill="#0f172a" fill-opacity="0.85" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="438" cy="59" r="5" fill="#f59e0b" />
+  <text x="608" y="64" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">
+    PROUDLY MADE IN INDIA · COMING SOON
+  </text>
+
+  <!-- Main Title -->
+  <text x="600" y="148" text-anchor="middle" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="60" font-weight="900" letter-spacing="-1">
+    JUSPINDER Browser
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="192" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="20" font-weight="500">
+    Next-Generation Privacy-First AI Web Browser by JUSPINDER AI
+  </text>
+
+  <!-- Feature Pills Row -->
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="13.5" font-weight="700">
+    <rect x="128" y="226" width="218" height="38" rx="19" fill="#0f172a" fill-opacity="0.82" stroke="#10b981" stroke-opacity="0.42" />
+    <text x="237" y="250" text-anchor="middle" fill="#34d399">Zero-Load Ad Shield</text>
+
+    <rect x="362" y="226" width="228" height="38" rx="19" fill="#0f172a" fill-opacity="0.82" stroke="#3b82f6" stroke-opacity="0.42" />
+    <text x="476" y="250" text-anchor="middle" fill="#93c5fd">5 Engines · Zero Data Shared</text>
+
+    <rect x="606" y="226" width="228" height="38" rx="19" fill="#0f172a" fill-opacity="0.82" stroke="#8b5cf6" stroke-opacity="0.42" />
+    <text x="720" y="250" text-anchor="middle" fill="#c4b5fd">Windows 10/11 &amp; Android</text>
+
+    <rect x="850" y="226" width="222" height="38" rx="19" fill="#0f172a" fill-opacity="0.82" stroke="#f59e0b" stroke-opacity="0.42" />
+    <text x="961" y="250" text-anchor="middle" fill="#fbbf24">100% Free · Closed-Source</text>
+  </g>
+
+  <!-- Footer Domain -->
+  <text x="600" y="305" text-anchor="middle" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="0.8">
+    https://juspinderbrowser.sbs
+  </text>
+</svg>

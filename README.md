@@ -1,53 +1,78 @@
 <p align="center">
-  <img src="./assets/juspinder-logo.png" alt="JUSPINDER Browser Official Logo" width="96" height="96" />
-</p>
-
-<h1 align="center">JUSPINDER Browser</h1>
-
-<p align="center">
-  <strong>Next-Generation Privacy-First AI Web Browser — Proudly Built in India by JUSPINDER AI</strong>
+  <a href="https://juspinderbrowser.sbs">
+    <img src="./assets/hero-banner.svg" alt="JUSPINDER Browser — Next-Gen Privacy-First AI Browser Built in India" width="100%" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://juspinderbrowser.sbs">Official Website</a> •
-  <a href="https://juspinderbrowser.sbs/desktop">Windows Desktop</a> •
-  <a href="https://juspinderbrowser.sbs/search-engines">Supported Search Engines</a> •
-  <a href="https://juspinderbrowser.sbs/security">Security</a> •
-  <a href="https://juspinderbrowser.sbs/privacy">Privacy Policy</a>
+  <a href="https://juspinderbrowser.sbs">
+    <img src="https://img.shields.io/badge/Website-juspinderbrowser.sbs-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" />
+  </a>
+  <img src="https://img.shields.io/badge/Windows_10_%26_11-Coming_Soon-f59e0b?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Coming Soon" />
+  <img src="https://img.shields.io/badge/Android-Coming_Soon-10b981?style=for-the-badge&logo=android&logoColor=white" alt="Android Coming Soon" />
+  <img src="https://img.shields.io/badge/License-Proprietary_(100%25_Free)-7c3aed?style=for-the-badge" alt="Proprietary 100% Free" />
+  <img src="https://img.shields.io/badge/Made_in-India-FF9933?style=for-the-badge" alt="Made in India" />
+</p>
+
+<p align="center">
+  <a href="https://juspinderbrowser.sbs"><strong>Official Website</strong></a> ·
+  <a href="https://juspinderbrowser.sbs/desktop"><strong>Windows Desktop</strong></a> ·
+  <a href="https://juspinderbrowser.sbs/search-engines"><strong>Search Engines</strong></a> ·
+  <a href="https://juspinderbrowser.sbs/security"><strong>Security</strong></a> ·
+  <a href="https://juspinderbrowser.sbs/privacy"><strong>Privacy Policy</strong></a> ·
+  <a href="https://juspinderbrowser.sbs/contact"><strong>Contact</strong></a>
 </p>
 
 ---
 
-## What is JUSPINDER Browser?
+## About JUSPINDER Browser
 
-**JUSPINDER Browser** is a 100% free, privacy-first, closed-source web browser independently built in India by **JUSPINDER AI** for **Windows 10 / 11 (64-bit)** and **Android**.
+**JUSPINDER Browser** is a **100% free, privacy-first, closed-source web browser** independently built in India by **JUSPINDER AI** for **Windows 10 / 11 (64-bit)** and **Android**.
 
-> **Availability Status:** Public downloads for both **Windows Desktop** and **Android** are **Coming Soon**. Official releases will be announced exclusively on [https://juspinderbrowser.sbs](https://juspinderbrowser.sbs).
+> [!IMPORTANT]
+> **Public Release Status:** Downloads for both **Windows Desktop** and **Android** are currently **Coming Soon**. Official releases will be announced exclusively on **[juspinderbrowser.sbs](https://juspinderbrowser.sbs)**.
 
-> **Note on Source Code:** JUSPINDER Browser is **100% Free, Proprietary (Closed-Source) Software**. This public repository serves exclusively as our official documentation hub, public roadmap, changelog, security policy, and community issue tracker. Application source code is private and not hosted here.
+> [!NOTE]
+> **Closed-Source Proprietary Software:** This public repository serves exclusively as our official documentation hub, roadmap, security/privacy overview, and community issue tracker. Application source code is private and not published here.
 
 ---
 
-## Key Highlights
+## Flagship PC & Mobile Capabilities
 
-- **Windows Desktop & Android Ecosystem:** Built natively for modern Windows 10/11 PCs and Android devices, including a 2-Way Phone ↔ PC Bridge.
-- **Zero-Load Ad & Tracker Shield:** Strips intrusive video and web ad payloads before they load while keeping pages clean and responsive.
-- **Built-In Desktop Productivity Suite:**
-  - 0.12s My PC Hardware, RAM, Storage & Battery Health PDF X-Ray
-  - Live Tab Audio Equalizer, Minimized Taskbar Sound Radar & Floating Media Controls (with 1-Click Save Video Frame as PNG)
-  - Offline Windows Native Screen OCR, Privacy Blur Brush, Table-to-CSV & Terms Vakeel AI
-  - Built-In Custom Desktop PDF Reader & Live Print Preview
-  - Real 1-Click RAM Booster & Global `Alt + Z` Panic Boss Key
-  - Adaptive Wallpaper Studio & 3 Signature Themes (Obsidian Dark, Moss Forest, Porcelain Light)
-- **Hardware-Backed Security:** AES-256-GCM Password Vault (Windows Hello / Android Biometrics), Live X.509 SSL Certificate Inspector, Per-Site Controls, and Third-Party Cookie Toggle.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Windows Desktop Superpowers</h3>
+      <ul>
+        <li><strong>Zero-Load 4-Layer Ad Shield:</strong> Strips intrusive video &amp; web ad payloads before they load.</li>
+        <li><strong>0.12s My PC Hardware X-Ray:</strong> CPU, RAM, GPU, SSDs, Battery Health % &amp; 1-click A4 PDF report.</li>
+        <li><strong>Live Audio Radar &amp; Media Controls:</strong> Tab equalizer, minimized Taskbar green speaker badge &amp; floating controls with <strong>Save Video Frame (PNG)</strong>.</li>
+        <li><strong>Offline WinRT Screen OCR:</strong> Extract text/code from paused videos &amp; scans offline, plus Privacy Blur Brush &amp; Table-to-CSV.</li>
+        <li><strong>Built-In PDF Reader &amp; Print Preview:</strong> Custom dark-glass PDF viewer with password unlock &amp; live paper Print Preview.</li>
+        <li><strong>Real RAM Booster &amp; <code>Alt + Z</code> Boss Key:</strong> Real working-set memory cleanup + 0.1s instant hide &amp; mute.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Ecosystem &amp; Fortress Security</h3>
+      <ul>
+        <li><strong>2-Way Phone ↔ PC Bridge:</strong> Transfer links, notes &amp; 25 MB PDFs in both directions with live Device ID/IP &amp; mutual disconnect.</li>
+        <li><strong>Terms Vakeel AI &amp; Docked AI 2.0:</strong> Turn long legal agreements into clean human bullet points while browsing.</li>
+        <li><strong>Adaptive Wallpaper Studio:</strong> Upload custom photos or pick 20 HD curated themes with automatic toolbar color tinting.</li>
+        <li><strong>Hardware-Backed AES-256 Vault:</strong> Protected by Windows Hello (Desktop) &amp; Android Biometrics / Keystore.</li>
+        <li><strong>Live SSL Certificate Inspector:</strong> Inspect X.509 issuer, validity &amp; SHA-256/SHA-1 fingerprints directly from the address bar.</li>
+        <li><strong>Compact Site Controls:</strong> Per-site permissions, Third-Party Cookie toggle &amp; 1-click Desktop Web App shortcuts.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Supported Search Engines (Zero Data Sharing)
 
-JUSPINDER Browser supports **5 built-in search engines**:
+JUSPINDER Browser supports **5 built-in search engines** — with **zero affiliate/referral tracking codes** and **zero personal data shared with Brave or any third-party search engine**:
 
-| Search Engine | Domain | Tracking / Affiliate Tags | Personal Data Shared by JUSPINDER |
+| Search Engine | Domain | Affiliate / Tracking Params | Personal Data Shared by JUSPINDER |
 | :--- | :--- | :---: | :---: |
 | **Google** | `google.com` | None | **Zero** |
 | **DuckDuckGo** | `duckduckgo.com` | None | **Zero** |
@@ -55,28 +80,30 @@ JUSPINDER Browser supports **5 built-in search engines**:
 | **Bing** | `bing.com` | None | **Zero** |
 | **Yahoo** | `search.yahoo.com` | None | **Zero** |
 
-JUSPINDER Browser **never shares your JUSPINDER account, browsing history, bookmarks, saved passwords, device identifiers, or affiliate tracking parameters with Brave or any other third-party search engine**. Learn more on our [Supported Search Engines & Data-Flow Transparency page](https://juspinderbrowser.sbs/search-engines).
+Read our full breakdown at **[juspinderbrowser.sbs/search-engines](https://juspinderbrowser.sbs/search-engines)**.
 
 ---
 
-## Official Links
+## Official Update from JUSPINDER AI
 
-- **Official Website:** https://juspinderbrowser.sbs
-- **Windows Desktop Preview:** https://juspinderbrowser.sbs/desktop
-- **Supported Search Engines:** https://juspinderbrowser.sbs/search-engines
-- **Security & Permissions:** https://juspinderbrowser.sbs/security
-- **Privacy Policy:** https://juspinderbrowser.sbs/privacy
-- **Release Changelog:** https://juspinderbrowser.sbs/changelog
-- **Contact & Support:** https://juspinderbrowser.sbs/contact
+<details open>
+  <summary><strong>Product Transition: Islamic Voice Assistant → JUSPINDER Browser</strong></summary>
+  <br />
+  As previously announced by <strong>JUSPINDER AI</strong>, the <strong>Islamic Voice Assistant</strong> app has been officially discontinued and is no longer maintained. Our engineering team is now focused on <strong>JUSPINDER Browser</strong> — available soon at <a href="https://juspinderbrowser.sbs">https://juspinderbrowser.sbs</a>.
+</details>
 
 ---
 
-## Product Update from JUSPINDER AI
+## Documentation & Policies
 
-As previously announced, the **Islamic Voice Assistant** app by JUSPINDER AI has been officially discontinued. Our engineering focus is now dedicated to **JUSPINDER Browser** ([juspinderbrowser.sbs](https://juspinderbrowser.sbs)).
+- [Release Changelog & Roadmap](./CHANGELOG.md)
+- [Security Policy](./SECURITY.md)
+- [Privacy Summary](./PRIVACY.md)
+- [Proprietary License](./LICENSE)
 
 ---
 
-## License
-
-Copyright © 2026 **JUSPINDER AI**. All Rights Reserved. See [LICENSE](./LICENSE) for full details.
+<p align="center">
+  <strong>© 2026 JUSPINDER AI · Proudly Made in India</strong><br />
+  <a href="https://juspinderbrowser.sbs">https://juspinderbrowser.sbs</a>
+</p>
