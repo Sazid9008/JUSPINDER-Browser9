@@ -20,6 +20,7 @@
   <a href="https://juspinderbrowser.sbs/search-engines"><strong>Search Engines</strong></a> ·
   <a href="https://juspinderbrowser.sbs/security"><strong>Security</strong></a> ·
   <a href="https://juspinderbrowser.sbs/privacy"><strong>Privacy Policy</strong></a> ·
+  <a href="https://juspinderbrowser.sbs/legal/open-source"><strong>Open Source</strong></a> ·
   <a href="https://juspinderbrowser.sbs/contact"><strong>Contact</strong></a>
 </p>
 
@@ -87,6 +88,14 @@ Read our full breakdown at **[juspinderbrowser.sbs/search-engines](https://juspi
 ## Official Update from JUSPINDER AI
 
 <details open>
+  <summary><strong>Architecture Milestone (v5.1.0): Migrated to Standalone Native Chromium C++ Desktop Engine</strong></summary>
+  <br />
+  <strong>JUSPINDER Browser Desktop (Windows x64)</strong> has officially transitioned to a <strong>100% standalone native C++ desktop browser engine</strong> built on the open-source <strong>Chromium</strong> project — with JUSPINDER's complete Unified Stitch Dark/Light UI embedded directly inside the native binary, real Windows 11 Hello Biometric &amp; DPAPI Vault, native Extensions support, side-docked Developer Tools, and zero wrapper overhead. See full open-source attributions at <a href="https://juspinderbrowser.sbs/legal/open-source">juspinderbrowser.sbs/legal/open-source</a>.
+</details>
+
+<br />
+
+<details>
   <summary><strong>Product Transition: Islamic Voice Assistant → JUSPINDER Browser</strong></summary>
   <br />
   As previously announced by <strong>JUSPINDER AI</strong>, the <strong>Islamic Voice Assistant</strong> app has been officially discontinued and is no longer maintained. Our engineering team is now focused on <strong>JUSPINDER Browser</strong> — available soon at <a href="https://juspinderbrowser.sbs">https://juspinderbrowser.sbs</a>.
@@ -94,9 +103,19 @@ Read our full breakdown at **[juspinderbrowser.sbs/search-engines](https://juspi
 
 ---
 
+## Contributors & Credits
+
+| Contributor | Role |
+| :--- | :--- |
+| **Mohammad Sahil** (`@Sazid9008`) | Founder & Lead Architect, JUSPINDER AI |
+| **Antigravity** *(Google DeepMind)* | AI Engineering Contributor — Native C++ Engine Migration, Unified Stitch UI & Desktop Bridge |
+
+---
+
 ## Documentation & Policies
 
 - [Release Changelog & Roadmap](./CHANGELOG.md)
+- [Open Source Acknowledgements](https://juspinderbrowser.sbs/legal/open-source)
 - [Security Policy](./SECURITY.md)
 - [Privacy Summary](./PRIVACY.md)
 - [Proprietary License](./LICENSE)

@@ -8,16 +8,16 @@ All official release announcements and milestones for **JUSPINDER Browser** (Win
 
 ## Upcoming Public Release Highlights
 
-### Windows Desktop (Windows 10 & 11, 64-bit) — Coming Soon
+### Windows Desktop (Windows 10 & 11, 64-bit) — v5.1.0 Native C++ Engine (Coming Soon)
+- **Full Native C++ Chromium Engine Migration:** Standalone Windows x64 native browser engine with tamper-proof embedded JUSPINDER Stitch UI
+- **Unified Stitch Design System:** 2 Signature Themes (**Dark** & **Light**) with Violet `#7C6BFF` accents, persistent 88px TopBar, floating All-Site Context Menu, and live Address Bar suggestions
+- **Native Windows 11 Hello & DPAPI Vault:** Real PC Fingerprint / Face / Windows PIN authentication with hardware-bound DPAPI encryption for Passwords & Payment Cards
+- **Full Extensions Support & Side-Docked Developer Tools:** Pin/Unpin extensions to the TopBar with real extension popups + native side-docked DevTools
 - Zero-Load 4-Layer YouTube & Web Ad Shield
 - 5 Built-In Search Engines (Google, DuckDuckGo, Brave Search, Bing, Yahoo) with Zero Third-Party Data Sharing
 - 0.12s Native My PC Hardware, RAM, Storage & Battery Health PDF X-Ray
-- Live Tab Audio Equalizer, Minimized Taskbar Speaker Badge & Floating Media Controls (with 1-Click Save Video Frame as PNG)
-- Custom Built-In Desktop PDF Reader (Night Mode + Password Unlock) & Live Print Preview
-- Offline Windows Native Screen OCR, Privacy Blur Brush, Table-to-CSV & Terms Vakeel AI
-- 2-Way PC ↔ Android Phone Bridge (up to 25 MB PDFs + Live Device ID/IP)
-- Real Working-Set 1-Click RAM Booster & Global `Alt + Z` Panic Boss Key
-- Adaptive Wallpaper Studio, 3 Signature Themes (Obsidian, Moss, Porcelain), Live SSL Certificate Inspector & Compact Site Controls
+- Real Working-Set 1-Click RAM Booster, Always-on-Top Pin & Live Media Controls
+- Real Downloads Manager with Unverified Download Protection ("Download anyway" / "Discard")
 
 ### Android (Android 6.0 – 15) — Coming Soon
 - Privacy-First Mobile Browsing with Ad & Scam Shield
